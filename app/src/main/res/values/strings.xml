@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دانا بات اِدو</string>
+    <string name="app_tagline">سامانه هوشمند آموزش و یادگیری</string>
+
+    <string name="student">دانش‌آموز</string>
+    <string name="student_description">ورود به بخش دانش‌آموزان</string>
+
+    <string name="teacher">معلم</string>
+    <string name="teacher_description">ورود به بخش معلمان</string>
+
+    <string name="management">مدیریت</string>
+    <string name="management_description">مدیریت سامانه آموزشی</string>
+
+    <string name="library">کتابخانه درسی</string>
+    <string name="library_description">دسترسی به محتوای آموزشی</string>
+
+    <string name="exams">آزمون‌ها</string>
+    <string name="exams_description">تمرین و ارزیابی آموخته‌ها</string>
+</resources>
