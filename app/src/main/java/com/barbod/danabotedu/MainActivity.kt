@@ -11,6 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
@@ -34,6 +35,8 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun MainScreen() {
+    val context = LocalContext.current
+
     Scaffold { padding ->
         Column(
             modifier = Modifier
@@ -44,7 +47,7 @@ fun MainScreen() {
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Text(
-                text = "دانا بات اِدو",
+                text = context.getString(R.string.app_name),
                 style = MaterialTheme.typography.headlineLarge,
                 color = MaterialTheme.colorScheme.primary
             )
@@ -52,17 +55,36 @@ fun MainScreen() {
             Spacer(modifier = Modifier.height(8.dp))
 
             Text(
-                text = "سامانه هوشمند آموزش و یادگیری",
+                text = context.getString(R.string.app_tagline),
                 style = MaterialTheme.typography.bodyLarge
             )
 
             Spacer(modifier = Modifier.height(28.dp))
 
-            MenuCard("دانش‌آموز", "ورود به بخش دانش‌آموزان")
-            MenuCard("معلم", "ورود به بخش معلمان")
-            MenuCard("مدیریت", "مدیریت سامانه آموزشی")
-            MenuCard("کتابخانه درسی", "دسترسی به محتوای آموزشی")
-            MenuCard("آزمون‌ها", "تمرین و ارزیابی آموخته‌ها")
+            MenuCard(
+                context.getString(R.string.student),
+                context.getString(R.string.student_description)
+            )
+
+            MenuCard(
+                context.getString(R.string.teacher),
+                context.getString(R.string.teacher_description)
+            )
+
+            MenuCard(
+                context.getString(R.string.management),
+                context.getString(R.string.management_description)
+            )
+
+            MenuCard(
+                context.getString(R.string.library),
+                context.getString(R.string.library_description)
+            )
+
+            MenuCard(
+                context.getString(R.string.exams),
+                context.getString(R.string.exams_description)
+            )
         }
     }
 }
